@@ -28,7 +28,24 @@ const App = () => {
   }
 
   return (
-    <Container maxWidth="md" sx={{py:4}}>
+     <Box
+      sx={{
+        backgroundColor: "gray",
+        minHeight: "100vh",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        py: 4,
+      }}>
+
+    <Container maxWidth="md" sx={{py:4,
+      backgroundColor: "white",
+        color: "black",
+          borderRadius: 4,
+          p: 4,
+          boxShadow: "0 4px 20px rgba(255, 255, 255, 0.1)",
+      
+    }}>
 
       <Typography variant="h3" component="h1" gutterBottom>
         Email Reply generator ...
@@ -100,6 +117,8 @@ const App = () => {
       )  }
 
     </Container>
+
+    </Box>
   )
 }
 
